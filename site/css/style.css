@@ -3,9 +3,9 @@
    ========================================================================== */
 
 :root {
-  --gold: #a9822f;
-  --gold-dark: #8a6a23;
-  --gold-light: #d9b968;
+  --gold: #a8883f;
+  --gold-dark: #887030;
+  --gold-light: #c4a666;
   --charcoal: #1c1c1c;
   --ink: #262624;
   --gray-800: #33322f;
@@ -763,7 +763,12 @@ a { color: inherit; text-decoration: none; }
   padding-bottom: 28px;
   border-bottom: 1px solid rgba(255,255,255,0.12);
 }
-.site-footer .brand img { height: 48px; filter: brightness(0) invert(1); opacity: 0.92; }
+.site-footer .brand img {
+  height: 48px;
+  background: #fff;
+  padding: 8px 14px;
+  border-radius: var(--radius-sm);
+}
 .footer-links {
   list-style: none;
   display: flex;
