@@ -26,28 +26,53 @@
     });
   }
 
-  var form = document.getElementById("contact-form");
-  if (form) {
-    form.addEventListener("submit", function (event) {
+  document.querySelectorAll("form[data-contact-email]").forEach(function (leadForm) {
+    leadForm.addEventListener("submit", function (event) {
       event.preventDefault();
-      var name = form.querySelector("#c-name").value.trim();
-      var phone = form.querySelector("#c-phone").value.trim();
-      var business = form.querySelector("#c-business").value.trim();
-      var reason = form.querySelector("#c-reason").value.trim();
 
-      var subject = "פנייה חדשה מהאתר - " + name;
-      var body =
-        "שם מלא: " + name +
-        "\nטלפון: " + phone +
-        "\nשם העסק: " + business +
-        "\nסיבת הפנייה: " + reason;
+      function fieldValue(fieldName) {
+        var field = leadForm.querySelector('[name="' + fieldName + '"]');
+        return field ? field.value.trim() : "";
+      }
+
+      var name = fieldValue("name");
+      var phone = fieldValue("phone");
+      var business = fieldValue("business");
+      var reason = fieldValue("reason");
+
+      var subject = "פנייה חדשה מהאתר" + (name ? " - " + name : "");
+      var lines = [];
+      if (name) lines.push("שם מלא: " + name);
+      if (phone) lines.push("טלפון: " + phone);
+      if (business) lines.push("שם העסק: " + business);
+      if (reason) lines.push("סיבת הפנייה: " + reason);
 
       var mailto =
-        "mailto:" + form.dataset.contactEmail +
+        "mailto:" + leadForm.dataset.contactEmail +
         "?subject=" + encodeURIComponent(subject) +
-        "&body=" + encodeURIComponent(body);
+        "&body=" + encodeURIComponent(lines.join("\n"));
 
       window.location.href = mailto;
     });
+  });
+
+  var revealEls = document.querySelectorAll(".reveal");
+  if (revealEls.length) {
+    if ("IntersectionObserver" in window) {
+      var observer = new IntersectionObserver(
+        function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("is-visible");
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.12, rootMargin: "0px 0px -40px 0px" }
+      );
+      revealEls.forEach(function (el) { observer.observe(el); });
+    } else {
+      revealEls.forEach(function (el) { el.classList.add("is-visible"); });
+    }
   }
 })();

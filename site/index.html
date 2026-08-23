@@ -73,8 +73,31 @@
           <strong>במצב כזה חשוב להגיב נכון, במהירות ובמקצועיות</strong> — ולפעול באופן מסודר כבר מהשלב הראשון.
         </p>
         <div class="hero__actions">
-          <a class="btn btn--gold" href="#contact">לתיאום שיחה דחופה</a>
+          <form class="quick-form hero__form" data-contact-email="" novalidate>
+            <input type="text" name="name" placeholder="שם מלא" aria-label="שם מלא" autocomplete="name" required />
+            <input type="tel" name="phone" placeholder="טלפון" aria-label="טלפון" autocomplete="tel" dir="ltr" required />
+            <button type="submit" class="btn btn--gold">לתיאום שיחה דחופה</button>
+          </form>
         </div>
+      </div>
+      <div class="hero__visual" aria-hidden="true">
+        <svg viewBox="0 0 420 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="heroGoldBand" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#c4a666" />
+              <stop offset="1" stop-color="#887030" />
+            </linearGradient>
+            <linearGradient id="heroGrayBand" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#c9c6bc" />
+              <stop offset="1" stop-color="#8b887f" />
+            </linearGradient>
+          </defs>
+          <circle cx="210" cy="210" r="200" stroke="#a8883f" stroke-opacity="0.18" />
+          <circle cx="210" cy="210" r="150" stroke="#a8883f" stroke-opacity="0.12" />
+          <polygon points="70,300 160,90 200,90 110,300" fill="url(#heroGrayBand)" opacity="0.9" />
+          <polygon points="150,300 240,90 280,90 190,300" fill="#1c1c1c" opacity="0.85" />
+          <polygon points="230,300 320,90 360,90 270,300" fill="url(#heroGoldBand)" opacity="0.95" />
+        </svg>
       </div>
     </div>
   </section>
@@ -82,12 +105,12 @@
   <!-- ===================== מסך 2 – מתי צריך בודק שכר מוסמך ===================== -->
   <section class="section" id="when">
     <div class="container">
-      <div class="section-head">
+      <div class="section-head reveal">
         <h2>מתי צריך בודק שכר מוסמך?</h2>
       </div>
 
       <div class="situations">
-        <article class="situation-card" data-index="01">
+        <article class="situation-card reveal" data-index="01">
           <div class="situation-card__body">
             <h3>קנס, עיצום או חקירה של משרד העבודה</h3>
             <p>
@@ -97,7 +120,7 @@
           </div>
         </article>
 
-        <article class="situation-card" data-index="02">
+        <article class="situation-card reveal" data-index="02">
           <div class="situation-card__body">
             <h3>מניעה, איומים מצד עובדים או סימני אזהרה</h3>
             <p>
@@ -107,20 +130,28 @@
           </div>
         </article>
       </div>
+
+      <div class="quick-cta-card reveal">
+        <form class="quick-form" data-contact-email="" novalidate>
+          <input type="text" name="name" placeholder="שם מלא" aria-label="שם מלא" autocomplete="name" required />
+          <input type="tel" name="phone" placeholder="טלפון" aria-label="טלפון" autocomplete="tel" dir="ltr" required />
+          <button type="submit" class="btn btn--gold">לתיאום שיחה</button>
+        </form>
+      </div>
     </div>
   </section>
 
   <!-- ===================== מסך 3 – אודות ===================== -->
   <section class="section section--soft" id="about">
     <div class="container about">
-      <div class="about__media">
+      <div class="about__media reveal">
         <div class="about__photo-frame">
           <img src="assets/rina-meron.png" alt="רינה מרון - בודקת שכר מוסמכת, רואת חשבון ועורכת דין" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
           <span class="photo-fallback" aria-hidden="true">רינה מרון</span>
         </div>
       </div>
 
-      <div class="about__text">
+      <div class="about__text reveal">
         <h2>אודות רינה מרון</h2>
         <p>
           רינה מרון היא בודקת שכר מוסמכת מטעם משרד העבודה, ומהבודדות בישראל שמשלבות גם הכשרה כרואת חשבון
@@ -142,32 +173,32 @@
   <!-- ===================== מסך 4 – היתרונות ===================== -->
   <section class="section" id="advantages">
     <div class="container">
-      <div class="section-head">
+      <div class="section-head reveal">
         <h2>היתרונות - ניסיון מקצועי והוכחות</h2>
       </div>
 
       <div class="advantages-grid">
-        <div class="advantage-card">
+        <div class="advantage-card reveal">
           <span class="advantage-card__icon">1</span>
           <p>שילוב נדיר: בודקת שכר מוסמכת, רואת חשבון ועורכת דין מנוסה בדיני עבודה.</p>
         </div>
-        <div class="advantage-card">
+        <div class="advantage-card reveal">
           <span class="advantage-card__icon">2</span>
           <p>ניסיון מעשי בעשרות בדיקות שכר עבור מעסיקים.</p>
         </div>
-        <div class="advantage-card">
+        <div class="advantage-card reveal">
           <span class="advantage-card__icon">3</span>
           <p>ליווי מנכ״לים ומעסיקים בחקירות ובהליכי אכיפה מול משרד העבודה.</p>
         </div>
-        <div class="advantage-card">
+        <div class="advantage-card reveal">
           <span class="advantage-card__icon">4</span>
           <p>ניסיון בהגשת עשרות בקשות להפחתת עיצומים כספיים או ביטולם.</p>
         </div>
-        <div class="advantage-card">
+        <div class="advantage-card reveal">
           <span class="advantage-card__icon">5</span>
           <p>עיצומים בסכומים מצטברים של מיליוני שקלים שבוטלו או הופחתו - בכפוף לאימות הנתונים ולאישור הפרסום.</p>
         </div>
-        <div class="advantage-card">
+        <div class="advantage-card reveal">
           <span class="advantage-card__icon">6</span>
           <p>המלצות לקוחות ונתוני הצלחה שיוצגו רק לאחר אישור לפרסום.</p>
         </div>
@@ -178,12 +209,12 @@
   <!-- ===================== מסך 5 – שירותים ===================== -->
   <section class="section section--soft" id="services">
     <div class="container">
-      <div class="section-head">
+      <div class="section-head reveal">
         <h2>שירותים</h2>
       </div>
 
       <div class="services-grid">
-        <article class="service-card">
+        <article class="service-card reveal">
           <span class="service-card__num" aria-hidden="true">
             <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h8l4 4v14H7z"/><path d="M15 3v4h4"/><circle cx="11" cy="14.5" r="2.6"/><path d="M13 16.5L15.5 19"/></svg>
           </span>
@@ -191,7 +222,7 @@
           <p>בחינת הדרישה והמסמכים, בדיקת הליקויים, ליווי בתיקון והכנת אישור בודק שכר בהתאם לצורך.</p>
         </article>
 
-        <article class="service-card">
+        <article class="service-card reveal">
           <span class="service-card__num" aria-hidden="true">
             <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="10" r="7"/><polyline points="8.7 10 10.6 12.3 15.3 7.4"/><path d="M8 16.3L6.3 22l5.7-3 5.7 3-1.7-5.7"/></svg>
           </span>
@@ -199,7 +230,7 @@
           <p>בדיקת הליקויים שהתגלו, וידוא ביצוע התיקונים והכנת התיעוד או האישור המקצועי המתאים.</p>
         </article>
 
-        <article class="service-card">
+        <article class="service-card reveal">
           <span class="service-card__num" aria-hidden="true">
             <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="9" r="2.6"/><path d="M2.5 21v-1.5A4.5 4.5 0 017 15h2a4.5 4.5 0 014.5 4.5V21"/><path d="M14.5 15.3a4 4 0 013.9 4V21"/></svg>
           </span>
@@ -207,7 +238,7 @@
           <p>בדיקת תנאי השכר וההעסקה של עובדי קבלן, מסמכי ההתקשרות ומנגנוני בקרה רלוונטיים.</p>
         </article>
 
-        <article class="service-card">
+        <article class="service-card reveal">
           <span class="service-card__num" aria-hidden="true">
             <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V13M10 20V4M16 20v-9M22 20H2"/></svg>
           </span>
@@ -215,7 +246,7 @@
           <p>בדיקה תקופתית או נקודתית, מיפוי פערים, דו״ח ממצאים והמלצות מעשיות לתיקון.</p>
         </article>
 
-        <article class="service-card">
+        <article class="service-card reveal">
           <span class="service-card__num" aria-hidden="true">
             <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0115.4-6.4M21 12a9 9 0 01-15.4 6.4"/><polyline points="18.4 3.6 18.4 6.6 15.4 6.6"/><polyline points="5.6 20.4 5.6 17.4 8.6 17.4"/></svg>
           </span>
@@ -223,7 +254,7 @@
           <p>יישום ההמלצות, בדיקות חוזרות ובניית תהליכי בקרה לצמצום הישנות של ליקויים.</p>
         </article>
 
-        <article class="service-card">
+        <article class="service-card reveal">
           <span class="service-card__num" aria-hidden="true">
             <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/><path d="M8 14.5h.01M12 14.5h.01M16 14.5h.01M8 18h.01M12 18h.01"/></svg>
           </span>
@@ -237,12 +268,12 @@
   <!-- ===================== מסך 6 – למי השירות מתאים ===================== -->
   <section class="section" id="audience">
     <div class="container">
-      <div class="section-head">
+      <div class="section-head reveal">
         <h2>למי השירות מתאים - ולמי לא</h2>
       </div>
 
       <div class="audience-grid">
-        <div class="audience-card audience-card--yes">
+        <div class="audience-card audience-card--yes reveal">
           <h3><span class="mark mark--yes"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 12 10 18 20 6"/></svg></span> למי השירות מתאים?</h3>
           <ul>
             <li><span class="mark mark--yes"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 12 10 18 20 6"/></svg></span> למעסיקים שקיבלו פנייה, דרישה, ביקורת, זימון לחקירה, התראה או עיצום ממשרד העבודה.</li>
@@ -254,7 +285,7 @@
           </ul>
         </div>
 
-        <div class="audience-card audience-card--no">
+        <div class="audience-card audience-card--no reveal">
           <h3><span class="mark mark--no"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="5" x2="19" y2="19"/><line x1="19" y1="5" x2="5" y2="19"/></svg></span> למי השירות אינו מתאים?</h3>
           <ul>
             <li><span class="mark mark--no"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="5" x2="19" y2="19"/><line x1="19" y1="5" x2="5" y2="19"/></svg></span> לעובדים פרטיים שמבקשים בדיקה של תלוש אישי או חישוב זכויות מול מעסיק.</li>
@@ -263,18 +294,26 @@
           </ul>
         </div>
       </div>
+
+      <div class="quick-cta-card reveal">
+        <form class="quick-form" data-contact-email="" novalidate>
+          <input type="text" name="name" placeholder="שם מלא" aria-label="שם מלא" autocomplete="name" required />
+          <input type="tel" name="phone" placeholder="טלפון" aria-label="טלפון" autocomplete="tel" dir="ltr" required />
+          <button type="submit" class="btn btn--gold">לתיאום שיחה</button>
+        </form>
+      </div>
     </div>
   </section>
 
   <!-- ===================== מסך 7 – איך זה עובד ===================== -->
   <section class="section section--dark" id="process">
     <div class="container">
-      <div class="section-head">
+      <div class="section-head reveal">
         <h2>איך זה עובד? שתי סיטואציות</h2>
       </div>
 
       <div class="process-grid">
-        <article class="process-card">
+        <article class="process-card reveal">
           <h3>סיטואציה 1 - קנס / עיצום / חקירה</h3>
           <span class="process-outcome">אישור בודק שכר</span>
           <ol class="steps">
@@ -286,7 +325,7 @@
           </ol>
         </article>
 
-        <article class="process-card">
+        <article class="process-card reveal">
           <h3>סיטואציה 2 - מניעה / איומי עובדים / סימן אזהרה / שקט נפשי</h3>
           <span class="process-outcome">דו״ח בודק שכר</span>
           <ol class="steps">
@@ -304,54 +343,54 @@
   <!-- ===================== מסך 8 – שאלות ותשובות ===================== -->
   <section class="section section--soft" id="faq">
     <div class="container">
-      <div class="section-head">
+      <div class="section-head reveal">
         <h2>שאלות ותשובות</h2>
       </div>
 
       <div class="faq-list">
-        <details class="faq-item">
+        <details class="faq-item reveal">
           <summary>קיבלתי דרישת מסמכים ממשרד העבודה. מה הדבר הראשון שצריך לעשות?<span class="plus">+</span></summary>
           <div class="faq-item__body">
             <p>לבדוק מה בדיוק נדרש, מהו המועד ואילו מסמכים קיימים — לפני שמעבירים חומר או משיבים באופן חלקי.</p>
           </div>
         </details>
 
-        <details class="faq-item">
+        <details class="faq-item reveal">
           <summary>קיבלתי הודעה על כוונת חיוב. האם עדיין אפשר לפעול?<span class="plus">+</span></summary>
           <div class="faq-item__body">
             <p>יש לבחון מיד את הודעת החיוב, המועדים, הממצאים והתיקונים שניתן לבצע או להוכיח. ככל שממתינים, מרחב הפעולה עלול להצטמצם.</p>
           </div>
         </details>
 
-        <details class="faq-item">
+        <details class="faq-item reveal">
           <summary>כבר הוטל עליי עיצום כספי. האם אישור בודק שכר יכול לסייע?<span class="plus">+</span></summary>
           <div class="faq-item__body">
             <p>בנסיבות מסוימות, תיקון ליקויים ואישור מקצועי עשויים להיות רלוונטיים ואף קריטיים להמשך הטיפול או לבקשה להפחתה או לביטול. אין הבטחה לתוצאה וכל מקרה נבחן לגופו.</p>
           </div>
         </details>
 
-        <details class="faq-item">
+        <details class="faq-item reveal">
           <summary>כבר תיקנתי את הטעות לעובד. האם זה מספיק?<span class="plus">+</span></summary>
           <div class="faq-item__body">
             <p>לא תמיד. לעיתים נדרשים בדיקה, אימות ותיעוד מקצועי של התיקון, בהתאם לשלב ההליך ונסיבות המקרה.</p>
           </div>
         </details>
 
-        <details class="faq-item">
+        <details class="faq-item reveal">
           <summary>חשב השכר אומר שהכול היה תקין. למה עדיין צריך בדיקה?<span class="plus">+</span></summary>
           <div class="faq-item__body">
             <p>חשב שכר עוסק בהכנת השכר השוטפת. בודק שכר מוסמך מבצע בדיקה מקצועית נפרדת של רכיבי השכר, הזכויות, המסמכים והעמידה בהוראות הרלוונטיות.</p>
           </div>
         </details>
 
-        <details class="faq-item">
+        <details class="faq-item reveal">
           <summary>אילו מסמכים צריך להכין?<span class="plus">+</span></summary>
           <div class="faq-item__body">
             <p>בדרך כלל: תלושי שכר, דוחות נוכחות, הסכמי העסקה, דוחות הפקדות לפנסיה והתכתבות עם משרד העבודה. הרשימה המדויקת נקבעת לאחר עיון בפנייה וכן בהתייחס לכל מקרה לגופו.</p>
           </div>
         </details>
 
-        <details class="faq-item">
+        <details class="faq-item reveal">
           <summary>האם בודק שכר מוסמך מחליף עורך דין?<span class="plus">+</span></summary>
           <div class="faq-item__body">
             <p>לא. אלה תפקידים מקצועיים שונים. בהתאם למקרה ייקבע אילו שירותים נדרשים ומי בעל המקצוע המתאים לכל חלק בהליך.</p>
@@ -366,7 +405,7 @@
   <!-- ===================== מסך 9 – צור קשר ===================== -->
   <section class="section" id="contact">
     <div class="container contact">
-      <div class="contact__info">
+      <div class="contact__info reveal">
         <h2>צור קשר</h2>
         <p>משרד העבודה כבר פנה אליכם? הזמן כאן חשוב.</p>
         <p>שלחו פרטים או את המסמך שקיבלתם, ונבחן את מצב העסק, את שלב ההליך ואת הצעד הבא המתאים.</p>
@@ -385,7 +424,7 @@
         <p class="contact__signature">רינה מרון | בודקת שכר מוסמכת, רואת חשבון ועורכת דין</p>
       </div>
 
-      <form class="contact__form" id="contact-form" data-contact-email="" novalidate>
+      <form class="contact__form reveal" id="contact-form" data-contact-email="" novalidate>
         <div class="form-row">
           <label for="c-name">שם מלא</label>
           <input type="text" id="c-name" name="name" autocomplete="name" required />
