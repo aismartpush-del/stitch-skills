@@ -87,27 +87,6 @@ a { color: inherit; text-decoration: none; }
 .section--dark h2, .section--dark h3 { color: #fff; }
 .section--dark p { color: #d8d4c6; }
 
-.eyebrow {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  font-size: 0.82rem;
-  font-weight: 700;
-  letter-spacing: 0.04em;
-  color: var(--gold-dark);
-  text-transform: uppercase;
-  margin-bottom: 14px;
-}
-.section--dark .eyebrow { color: var(--gold-light); }
-
-.eyebrow::before {
-  content: "";
-  width: 28px;
-  height: 2px;
-  background: var(--gold);
-  display: inline-block;
-}
-
 .section-head {
   max-width: 760px;
   margin: 0 auto 48px;
@@ -441,27 +420,6 @@ a { color: inherit; text-decoration: none; }
   font-weight: 800;
   font-size: 1.3rem;
 }
-.about__badge {
-  position: absolute;
-  bottom: -18px;
-  inset-inline-start: -18px;
-  background: var(--charcoal);
-  color: #fff;
-  padding: 16px 22px;
-  border-radius: var(--radius-md);
-  box-shadow: var(--shadow-md);
-  font-family: var(--font-heading);
-  font-weight: 700;
-  font-size: 0.95rem;
-  line-height: 1.4;
-}
-.about__badge span {
-  display: block;
-  color: var(--gold-light);
-  font-size: 0.78rem;
-  font-weight: 600;
-  margin-bottom: 2px;
-}
 .about__text h2 { margin-bottom: 22px; }
 .about__text p { font-size: 1.05rem; }
 
@@ -706,7 +664,6 @@ a { color: inherit; text-decoration: none; }
   border-radius: var(--radius-lg);
   padding: 40px;
 }
-.contact__info .eyebrow { color: var(--gold-light); }
 .contact__info h2 { color: #fff; }
 .contact__info p { color: #d8d4c6; }
 .contact__signature {
