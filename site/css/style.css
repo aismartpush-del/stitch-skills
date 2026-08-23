@@ -681,8 +681,7 @@ a { color: inherit; text-decoration: none; }
   flex-direction: column;
   gap: 16px;
 }
-.contact-details a,
-.contact-details__row {
+.contact-details a {
   display: flex;
   align-items: center;
   gap: 12px;
@@ -701,8 +700,7 @@ a { color: inherit; text-decoration: none; }
   align-items: center;
   justify-content: center;
 }
-.contact-details a > span:last-child,
-.contact-details__row > span:last-child {
+.contact-details a > span:last-child {
   min-width: 0;
   overflow-wrap: anywhere;
 }
