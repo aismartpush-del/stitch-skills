@@ -80,24 +80,29 @@
           </form>
         </div>
       </div>
-      <div class="hero__visual" aria-hidden="true">
-        <svg viewBox="0 0 420 420" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <defs>
-            <linearGradient id="heroGoldBand" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0" stop-color="#c4a666" />
-              <stop offset="1" stop-color="#887030" />
-            </linearGradient>
-            <linearGradient id="heroGrayBand" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0" stop-color="#c9c6bc" />
-              <stop offset="1" stop-color="#8b887f" />
-            </linearGradient>
-          </defs>
-          <circle cx="210" cy="210" r="200" stroke="#a8883f" stroke-opacity="0.18" />
-          <circle cx="210" cy="210" r="150" stroke="#a8883f" stroke-opacity="0.12" />
-          <polygon points="70,300 160,90 200,90 110,300" fill="url(#heroGrayBand)" opacity="0.9" />
-          <polygon points="150,300 240,90 280,90 190,300" fill="#1c1c1c" opacity="0.85" />
-          <polygon points="230,300 320,90 360,90 270,300" fill="url(#heroGoldBand)" opacity="0.95" />
-        </svg>
+      <div class="hero__visual">
+        <div class="hero__photo-ring">
+          <span class="hero__photo-accent" aria-hidden="true">
+            <svg viewBox="0 0 420 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="heroGoldBand" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#c4a666" />
+                  <stop offset="1" stop-color="#887030" />
+                </linearGradient>
+                <linearGradient id="heroGrayBand" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#c9c6bc" />
+                  <stop offset="1" stop-color="#8b887f" />
+                </linearGradient>
+              </defs>
+              <polygon points="40,300 120,60 155,60 75,300" fill="url(#heroGrayBand)" opacity="0.55" />
+              <polygon points="345,120 265,360 230,360 310,120" fill="url(#heroGoldBand)" opacity="0.6" />
+            </svg>
+          </span>
+          <div class="hero__photo-frame">
+            <img src="assets/rina-meron.png" alt="רינה מרון - בודקת שכר מוסמכת, רואת חשבון ועורכת דין" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <span class="photo-fallback" aria-hidden="true">רינה מרון</span>
+          </div>
+        </div>
       </div>
     </div>
   </section>

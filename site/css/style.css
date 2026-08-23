@@ -886,18 +886,56 @@ a { color: inherit; text-decoration: none; }
   border-color: rgba(196,166,102,0.5);
 }
 
-/* ---------- Hero decorative brand mark ---------- */
+/* ---------- Hero photo ---------- */
 
 .hero__visual {
   display: none;
   justify-self: center;
   width: 100%;
-  max-width: 420px;
+  max-width: 340px;
+  margin-top: 8px;
 }
-.hero__visual svg { width: 100%; height: auto; }
+.hero__photo-ring {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+}
+.hero__photo-accent {
+  position: absolute;
+  inset: -14%;
+  z-index: 0;
+}
+.hero__photo-accent svg { width: 100%; height: 100%; }
+.hero__photo-frame {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 6px solid #fff;
+  outline: 1px solid var(--border);
+  box-shadow: var(--shadow-lg);
+  background: var(--gray-100);
+}
+.hero__photo-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+}
+.hero__photo-frame .photo-fallback {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+}
+
+@media (min-width: 640px) {
+  .hero__visual { display: block; }
+}
 
 @media (min-width: 960px) {
-  .hero__visual { display: block; }
+  .hero__visual { max-width: 380px; }
 }
 
 /* ---------- Scroll-reveal ---------- */
