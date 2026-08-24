@@ -63,8 +63,25 @@
   <!-- ===================== מסך 1 – Hero ===================== -->
   <section class="hero" id="hero">
     <div class="container hero__grid">
+      <h1 class="hero__title">בודק שכר מוסמך לעסקים</h1>
+
+      <div class="hero__visual">
+        <div class="hero__photo-stage">
+          <span class="hero__photo-blob" aria-hidden="true"></span>
+          <img class="hero__photo-cutout" src="assets/rina-meron-cutout.png" alt="רינה מרון - בודקת שכר מוסמכת, רואת חשבון ועורכת דין" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <span class="photo-fallback" aria-hidden="true">רינה מרון</span>
+        </div>
+      </div>
+
+      <div class="hero__form-wrap">
+        <form class="quick-form hero__form" data-contact-email="" novalidate>
+          <input type="text" name="name" placeholder="שם מלא" aria-label="שם מלא" autocomplete="name" required />
+          <input type="tel" name="phone" placeholder="טלפון" aria-label="טלפון" autocomplete="tel" dir="ltr" required />
+          <button type="submit" class="btn btn--gold">לתיאום שיחה דחופה</button>
+        </form>
+      </div>
+
       <div class="hero__content">
-        <h1>בודק שכר מוסמך לעסקים</h1>
         <span class="hero__kicker"><span class="hero__kicker-dot"></span><span>רינה מרון | בודקת שכר מוסמכת, רואת חשבון ועורכת דין</span></span>
         <p class="hero__lead">
           קיבלתם פנייה, דרישת מסמכים, זימון לחקירה, הודעה על כוונת חיוב או עיצום ממשרד העבודה?
@@ -78,20 +95,6 @@
           </span>
           <span dir="ltr">072-397-5020</span>
         </a>
-        <div class="hero__actions">
-          <form class="quick-form hero__form" data-contact-email="" novalidate>
-            <input type="text" name="name" placeholder="שם מלא" aria-label="שם מלא" autocomplete="name" required />
-            <input type="tel" name="phone" placeholder="טלפון" aria-label="טלפון" autocomplete="tel" dir="ltr" required />
-            <button type="submit" class="btn btn--gold">לתיאום שיחה דחופה</button>
-          </form>
-        </div>
-      </div>
-      <div class="hero__visual">
-        <div class="hero__photo-stage">
-          <span class="hero__photo-blob" aria-hidden="true"></span>
-          <img class="hero__photo-cutout" src="assets/rina-meron-cutout.png" alt="רינה מרון - בודקת שכר מוסמכת, רואת חשבון ועורכת דין" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-          <span class="photo-fallback" aria-hidden="true">רינה מרון</span>
-        </div>
       </div>
     </div>
   </section>

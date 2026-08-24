@@ -315,10 +315,37 @@ a { color: inherit; text-decoration: none; }
 .hero__grid {
   position: relative;
   display: grid;
-  gap: 40px;
-  align-items: center;
+  gap: 24px;
+  grid-template-columns: 1fr;
+  grid-template-areas:
+    "title"
+    "visual"
+    "formwrap"
+    "content";
 }
-.hero__content { max-width: 680px; }
+@media (min-width: 480px) {
+  .hero__grid {
+    gap: 22px 16px;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+      "title title"
+      "formwrap visual"
+      "content content";
+  }
+}
+@media (min-width: 960px) {
+  .hero__grid {
+    align-items: center;
+    gap: 16px 48px;
+    grid-template-columns: 1.1fr 0.9fr;
+    grid-template-areas:
+      "title visual"
+      "content visual"
+      "formwrap visual";
+  }
+}
+.hero__title { grid-area: title; color: #fff; margin: 0 0 20px; }
+.hero__content { grid-area: content; max-width: 680px; min-width: 0; }
 .hero__kicker {
   display: flex;
   align-items: flex-start;
@@ -341,7 +368,6 @@ a { color: inherit; text-decoration: none; }
   min-width: 0;
   flex: 1 1 auto;
 }
-.hero h1 { color: #fff; margin-bottom: 20px; }
 .hero__lead {
   font-size: 1.18rem;
   color: #d9d5c8;
@@ -369,12 +395,6 @@ a { color: inherit; text-decoration: none; }
   height: 32px;
   border-radius: 50%;
   background: rgba(255,255,255,0.55);
-}
-.hero__actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 16px;
-  margin-top: 20px;
 }
 .hero__note {
   margin-top: 20px;
@@ -922,10 +942,6 @@ a { color: inherit; text-decoration: none; }
   .contact { grid-template-columns: 0.9fr 1.1fr; }
 }
 
-@media (min-width: 960px) {
-  .hero__grid { grid-template-columns: 1.1fr 0.9fr; }
-}
-
 @media (min-width: 1080px) {
   .services-grid { grid-template-columns: repeat(3, 1fr); }
 }
@@ -1000,11 +1016,17 @@ a { color: inherit; text-decoration: none; }
 /* ---------- Hero photo ---------- */
 
 .hero__visual {
-  order: -1;
+  grid-area: visual;
   justify-self: center;
+  align-self: start;
   width: 100%;
-  max-width: 260px;
-  margin: 0 auto 8px;
+  max-width: 220px;
+  min-width: 0;
+}
+.hero__form-wrap {
+  grid-area: formwrap;
+  align-self: center;
+  min-width: 0;
 }
 .hero__photo-stage {
   position: relative;
@@ -1042,12 +1064,12 @@ a { color: inherit; text-decoration: none; }
   border-radius: var(--radius-lg);
 }
 
-@media (min-width: 640px) {
-  .hero__visual { max-width: 320px; }
+@media (min-width: 480px) {
+  .hero__visual { max-width: 280px; }
 }
 
 @media (min-width: 960px) {
-  .hero__visual { order: 0; max-width: 400px; margin: 0; }
+  .hero__visual { max-width: 400px; align-self: center; }
 }
 
 /* ---------- Scroll-reveal ---------- */
